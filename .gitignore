@@ -1,0 +1,22 @@
+# Confidential — assessment papers and answer keys are Drive-only, never GitHub
+assessment/
+
+# Legacy/reference material (old deck, extracted media, original assessment notes)
+reference/
+
+# Local secrets / links
+.env
+.claude/lms_tms_api_key
+.claude/.env
+
+# OS / Office junk
+.DS_Store
+~$*
+*.tmp
+__pycache__/
+
+# Distribution archives (rebuildable — never pushed to GitHub)
+*.zip
+
+# Assessment builder carries the live questions & answer keys — confidential
+.claude/skills/wsq-assessment/
