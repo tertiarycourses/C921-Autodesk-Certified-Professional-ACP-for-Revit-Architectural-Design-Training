@@ -19,6 +19,10 @@ Each lab folder contains the Autodesk Revit file(s) used, a `README.md` instruct
 | 11 | 03 Model Documentation | [Create Section, Callout and Dependent Views](lab-11-create-section-callout-and-dependent-views/README.md) | LittleHouse.rvt |
 | 12 | 04 Design Specification | [Families, Tags, a Schedule and Drawing Sheets](lab-12-families-tags-a-schedule-and-drawing-sheets/README.md) | LittleHouse.rvt, Door Tag FR.rfa, Window Tag.rfa, Wall tag.rfa |
 
+## Supplementary practice
+
+[Revit 2025 Practice Set](revit-2025-practice-set/README.md) provides ten staged project checkpoints for additional practice with levels, walls, dimensions, doors, components, kitchens, lights, schedules, images, and linked references. The 658 MB binary pack is supplied through the learner Drive Labs folder; GitHub contains its instructions and checksum manifest only. This optional pack reinforces Labs 1, 4, 5, 6, 9, and 12 and does not replace assessed lab evidence.
+
 ## Attribution
 
 Sample Revit models and tag families are reused from these MIT-licensed repositories:

@@ -18,5 +18,12 @@ __pycache__/
 # Distribution archives (rebuildable — never pushed to GitHub)
 *.zip
 
+# User-supplied Revit 2025 practice binaries are distributed to learners through
+# the course Drive Labs folder. Keep only their instructions and checksum
+# manifest in the public repository.
+labs/revit-2025-practice-set/*
+!labs/revit-2025-practice-set/README.md
+!labs/revit-2025-practice-set/MANIFEST.sha256
+
 # Assessment builder carries the live questions & answer keys — confidential
 .claude/skills/wsq-assessment/

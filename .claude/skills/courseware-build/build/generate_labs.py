@@ -106,6 +106,12 @@ for a in ACT:
     doc.save(os.path.join(ldir, f"Lab-{a['num']:02d}-{sl}.docx"))
     index.append(f"| {a['num']:02d} | {t['code']} {t['title']} | [{a['title']}]({dirname}/README.md) | {', '.join(files) if files else '—'} |")
 
+supplement = getattr(C, "SUPPLEMENTARY_PRACTICE", None)
+if supplement:
+    index += ["", "## Supplementary practice", "",
+              f"[{supplement['title']}]({supplement['path']}) provides {supplement['summary']} "
+              f"{supplement['delivery']}"]
+
 index += ["", "## Attribution", "",
           "Sample Revit models and tag families are reused from these MIT-licensed repositories:", "",
           "- [ADN-DevTech/RevitTrainingMaterial](https://github.com/ADN-DevTech/RevitTrainingMaterial) — `LittleHouse.rvt`, `ModelCreation.rvt`",

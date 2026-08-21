@@ -120,3 +120,20 @@ RECOMMENDED = [
     "WSQ - AutoCAD Civil 3D for Infrastructure Design",
     "WSQ - Autodesk Certified Professional (ACP) for Revit Architectural Design",
 ]
+
+# Optional learner practice that supplements, but does not renumber or replace,
+# the 12 assessment-aligned labs.
+SUPPLEMENTARY_PRACTICE = dict(
+    title="Revit 2025 Practice Set",
+    path="revit-2025-practice-set/README.md",
+    summary=(
+        "Ten staged project checkpoints for additional practice with levels, walls, "
+        "dimensions, doors, components, kitchens, lights, schedules, images, and linked "
+        "references. This optional pack reinforces Labs 1, 4, 5, 6, 9, and 12 and does "
+        "not replace assessed lab evidence."
+    ),
+    delivery=(
+        "The 658 MB binary pack is supplied through the learner Drive Labs folder; "
+        "GitHub contains its instructions and checksum manifest only."
+    ),
+)
